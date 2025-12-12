@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FYOSA Candles Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <h2>FYOSA Candles Collection</h2>
+        <div class="grid-container">
+            
+            <div class="card-wrapper" style="--theme-color: #a56ab0;">
+                <div class="month-label">January</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Fleur des Montagnes — Switzerland"
+                    data-quote="Breathe in the calm of the Swiss peaks."
+                    data-img-src="img/1.png"
+                    data-candle-body="img/a1.png"
+                    data-question="What is the therapeutic theme of Sandalwood?"
+                    data-options="Deep Sleep Therapy,Calm ICU Decisions,Morning Energy Boost"
+                    data-correct="Calm ICU Decisions"
+                    data-color="#a56ab0"> 
+                    <img src="img/1.png" alt="Candle 1">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a1.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>Sandalwood</span></div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" style="--theme-color: #769c67;">
+                <div class="month-label">February</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Cairo Twilight — Egypt"
+                    data-quote="Where dusk meets ancient magic."
+                    data-img-src="img/2.png"
+                    data-candle-body="img/a2.png"
+                    data-question="What does the Cinnamon aroma promote?"
+                    data-options="Cooling Summer Breeze,Warm Patient Communication,Sports Recovery"
+                    data-correct="Warm Patient Communication"
+                    data-color="#769c67"> 
+                    <img src="img/2.png" alt="Candle 2">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a2.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>Cinnamon</span></div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" style="--theme-color: #a98362;">
+                <div class="month-label">March</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Desert Pearl — Qatar"
+                    data-quote="A whisper of desert luxury."
+                    data-img-src="img/3.png"
+                    data-candle-body="img/a3.png"
+                    data-question="How does Mocha Coffee scent help?"
+                    data-options="Alertness & Fatigue Management,Deep Meditation,Skin Hydration"
+                    data-correct="Alertness & Fatigue Management"
+                    data-color="#a98362"> 
+                    <img src="img/3.png" alt="Candle 3">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a3.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>Mocha Coffee</span></div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" style="--theme-color: #d49065;">
+                <div class="month-label">April</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Marrakech Muse — Morocco"
+                    data-quote="Mystique wrapped in Moroccan warmth."
+                    data-img-src="img/4.png"
+                    data-candle-body="img/a4.png"
+                    data-question="What is the key benefit of Lemongrass?"
+                    data-options="Sweet Dreams,Appetite Stimulation,Infection Control"
+                    data-correct="Infection Control"
+                    data-color="#d49065"> 
+                    <img src="img/4.png" alt="Candle 4">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a4.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>Lemongrass</span></div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" style="--theme-color: #8a965d;">
+                <div class="month-label">May</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Marina Glow — Singapore"
+                    data-quote="A glow born from ocean & skyline."
+                    data-img-src="img/5.png"
+                    data-candle-body="img/a5.png"
+                    data-question="Why is Lavender used in care settings?"
+                    data-options="Focus Enhancement,Stress Reduction,Physical Strength"
+                    data-correct="Stress Reduction"
+                    data-color="#8a965d"> 
+                    <img src="img/5.png" alt="Candle 5">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a5.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>Lavender</span></div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" style="--theme-color: #da91a3;">
+                <div class="month-label">June</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Jardin des Aromes — France"
+                    data-quote="Elegance blooming in every note."
+                    data-img-src="img/6.png"
+                    data-candle-body="img/a6.png"
+                    data-question="What theme does Aquatic Ocean represent?"
+                    data-options="Respiratory Freshness,Warm Comfort,Spicy Energy"
+                    data-correct="Respiratory Freshness"
+                    data-color="#da91a3"> 
+                    <img src="img/6.png" alt="Candle 6">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a6.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>Aquatic Ocean</span></div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" style="--theme-color: #74cacd;">
+                <div class="month-label">July</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Amore di Cera — Italy"
+                    data-quote="Italy’s warmth poured into wax."
+                    data-img-src="img/7.png"
+                    data-candle-body="img/a7.png"
+                    data-question="What does Cherry Blossom signify?"
+                    data-options="Recovery & Renewal,Intense Focus,Night Calm"
+                    data-correct="Recovery & Renewal"
+                    data-color="#74cacd"> 
+                    <img src="img/7.png" alt="Candle 7">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a7.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>Cherry Blossom</span></div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" style="--theme-color: #c29d47;">
+                <div class="month-label">August</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Fuji No Yuulight — Japan"
+                    data-quote="Serenity inspired by sacred mountains."
+                    data-img-src="img/8.png"
+                    data-candle-body="img/a8.png"
+                    data-question="What is the role of Oud Forest scent?"
+                    data-options="Stability in Critical Care,Playful Atmosphere,Instant Energy"
+                    data-correct="Stability in Critical Care"
+                    data-color="#c29d47"> 
+                    <img src="img/8.png" alt="Candle 8">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a8.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>Oud Forest</span></div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" style="--theme-color: #cba776;">
+                <div class="month-label">September</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Lanka Lumière — Sri Lanka"
+                    data-quote="Island light that warms the soul."
+                    data-img-src="img/9.png"
+                    data-candle-body="img/a9.png"
+                    data-question="What does Frankincense promote?"
+                    data-options="Deep Breathing & Mindfulness,Quick Reflexes,Social Interaction"
+                    data-correct="Deep Breathing & Mindfulness"
+                    data-color="#cba776"> 
+                    <img src="img/9.png" alt="Candle 9">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a9.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>Frankincense</span></div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" style="--theme-color: #adbb7d;">
+                <div class="month-label">October</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Sugandh Vatika — India"
+                    data-quote="A garden of timeless Indian aromas."
+                    data-img-src="img/10.png"
+                    data-candle-body="img/a10.png"
+                    data-question="What feeling does French Vanilla provide?"
+                    data-options="Sharp Alertness,Comfort in Care,Tropical Vibes"
+                    data-correct="Comfort in Care"
+                    data-color="#adbb7d"> 
+                    <img src="img/10.png" alt="Candle 10">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a10.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>French Vanilla</span></div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" style="--theme-color: #8384d7;">
+                <div class="month-label">November</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Bergluft — Germany"
+                    data-quote="A breath of crisp alpine purity."
+                    data-img-src="img/11.png"
+                    data-candle-body="img/a11.png"
+                    data-question="What is the therapeutic goal of White Musk?"
+                    data-options="Physical Power,Mental Balance,Digestive Health"
+                    data-correct="Mental Balance"
+                    data-color="#8384d7"> 
+                    <img src="img/11.png" alt="Candle 11">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a11.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>White Musk</span></div>
+                </div>
+            </div>
+
+            <div class="card-wrapper" style="--theme-color: #b09981;">
+                <div class="month-label">December</div>
+                <div class="box" onclick="openModal(this)"
+                    data-title="Sueño de Fuego — Spain"
+                    data-quote="Fire, passion, and Spanish dreams."
+                    data-img-src="img/12.png"
+                    data-candle-body="img/a12.png"
+                    data-question="How does Bulgarian Rose help patients?"
+                    data-options="Pain Relief,Memory Boost,Emotional Healing"
+                    data-correct="Emotional Healing"
+                    data-color="#b09981"> 
+                    <img src="img/12.png" alt="Candle 12">
+                    <div class="candle-container">
+                        <div class="candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="img/a12.png" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                    <div class="info-popup"><span>Bulgarian Rose</span></div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <div id="productModal" class="modal-overlay" onclick="closeModal(event)">
+        <div class="modal-content">
+            <button class="close-icon" onclick="closeModal(null)">&times;</button>
+            <div class="modal-image-container">
+                <img src="" id="modalImage" alt="Large Product Image">
+            </div>
+            
+            <div class="modal-details">
+                
+                <div id="modalQuiz" class="quiz-container">
+                    <h3 id="quizQuestion">Question goes here?</h3>
+                    <div class="options-wrapper" id="quizOptions">
+                        </div>
+                    
+                    <button id="nextBtn" class="next-btn" style="display: none;">Next</button>
+                    <div id="quizResult" class="quiz-result"></div>
+                </div>
+
+                <div id="modalInfo" style="display: none;">
+                    <h2 id="modalTitle"><span class="candle-name"></span><br><span class="location"></span></h2>
+                    <div class="divider"></div>
+                    <p id="modalQuote">"Quote goes here"</p>
+                    
+                    <div class="modal-candle-wrapper">
+                        <div class="candle big-candle">
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                            <img src="" id="modalCandleBody" class="candle-body-img" alt="Candle Body">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

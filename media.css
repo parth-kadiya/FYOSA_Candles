@@ -1,0 +1,479 @@
+/* =========================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================= */
+
+
+/* Small Mobile: Column modal layout */
+@media (max-width: 479px) {
+
+    .box img {
+        width: 90% !important;  /* 100% se ghatakar 65% kiya */
+        height: 90% !important;
+        object-fit: contain;    /* Image katega nahi, pura dikhega */
+        border-radius: 10px;
+    }
+
+    .month-label {
+        font-size: 1.2rem;
+    }
+
+    /* Modal Adjustments for Small Mobile */
+    .modal-content {
+        flex-direction: column;
+        max-width: 95vw;
+        max-height: 90vh;
+        width: 95vw;
+        height: auto; /* Auto height for full content fit */
+        overflow-y: hidden; /* Agar content zyada ho to modal mein scroll */
+    }
+    
+   .modal-image-container {
+        flex: none;
+        width: 100%;
+        height: 25vh; /* ✅ Height kam kar di (25vh) taaki niche content dikhe */
+        min-height: 180px;
+        position: relative;
+    }
+    
+    .modal-image-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* ✅ Pura cover karega, blank space nahi aayegi */
+        object-position: center;
+    }
+    
+    .modal-details {
+        width: 100%;
+        padding: 20px; /* Thoda kam padding for small screen */
+        border-left: none;
+        border-top: 2px solid #ff6a00; /* Top border for separation */
+        flex-shrink: 0; /* Details shrink na ho */
+    }
+    
+    .modal-details h2 {
+        font-size: 1.5rem; /* Chhota font for mobile */
+        margin-bottom: 8px;
+    }
+    
+    .modal-details .candle-name {
+        font-size: 1.5rem;
+    }
+    
+    .modal-details .location {
+        font-size: 0.9rem;
+        margin-top: 3px;
+    }
+    
+    .divider {
+        width: 40px; /* Chhota divider */
+        height: 2px;
+        margin: 8px auto 15px;
+    }
+    
+    .modal-details p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+    }
+    .modal-details {
+        padding: 15px; /* Pehle 20px tha */
+    }
+
+    /* 2. Question ka size aur margin kam kiya */
+    #quizQuestion {
+        font-size: 1.2rem;
+        margin-bottom: 15px;
+        margin-top: 5px;
+    }
+
+    /* 3. Options ke beech ka gap kam kiya */
+    .options-wrapper {
+        gap: 8px;
+        margin-bottom: 15px;
+    }
+
+    /* 4. Option button ko chota kiya */
+    .quiz-option {
+        padding: 8px 12px;
+        font-size: 0.95rem;
+    }
+
+    /* 5. Result message ka margin kam kiya */
+    .quiz-result {
+        margin-top: 10px;
+        font-size: 1rem;
+        min-height: auto;
+    }
+
+    /* 6. Next Button ko compact kiya */
+    .next-btn {
+        padding: 8px 30px;
+        font-size: 1rem;
+    }
+    .modal-candle-wrapper {
+        height: 100px; /* Chhota candle space */
+    }
+    
+    .big-candle {
+        transform: translateX(-50%) scale(0.85); 
+        
+        bottom: -25px; 
+    }
+    
+    .close-icon {
+        top: 8px;
+        right: 8px;
+        font-size: 1.3rem; /* Chhota icon */
+    }
+}
+
+/* Small Mobile: 1 column (default already handles, no change needed) */
+
+/* Big Mobile: 2 columns per row */
+@media (min-width: 480px) and (max-width: 767px) {
+    h2 {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+        letter-spacing: 2px;
+    }
+    
+    .main-wrapper {
+        padding: 15px;
+    }
+    
+    .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    height: auto; /* Explicit auto – content grow karega */
+    overflow-y: auto;
+}
+    
+    .box {
+        aspect-ratio: 1 / 1;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+    }
+    
+    .box:hover {
+        transform: translateY(-3px) scale(1.01);
+        box-shadow: 0 12px 24px rgba(255, 106, 0, 0.12);
+    }
+    
+    .info-popup span {
+        font-size: 1rem;
+        letter-spacing: 2px;
+    }
+    
+    /* Modal Adjustments for Big Mobile */
+   .modal-content {
+    flex-direction: column;
+    max-width: 95vw;
+    max-height: 90vh;
+    width: 95vw;
+    height: auto;
+    overflow-y: auto; /* Add: Scroll if needed */
+}
+    
+    .modal-image-container {
+        flex: none;
+        width: 100%;
+        height: 40vh;
+        min-height: 250px;
+    }
+    
+    .modal-details {
+        width: 100%;
+        padding: 25px;
+        border-left: none;
+        border-top: 2px solid #ff6a00;
+    }
+    
+    .modal-details h2 {
+        font-size: 1.8rem;
+    }
+    
+    .modal-details .candle-name {
+        font-size: 1.8rem;
+    }
+    
+    .modal-details .location {
+        font-size: 1rem;
+    }
+    
+    .modal-details p {
+        font-size: 1rem;
+    }
+    
+    .modal-candle-wrapper {
+        height: 120px;
+    }
+    
+    .big-candle {
+        transform: scale(1.0) translateX(-50%);
+    }
+    
+    .close-icon {
+        top: 10px;
+        right: 10px;
+        font-size: 1.5rem;
+    }
+}
+
+/* Tablet & Small Laptop: 3 columns per row */
+@media (min-width: 768px) and (max-width: 1199px) {
+    h2 {
+        font-size: 1.8rem;
+        margin-bottom: 18px;
+        letter-spacing: 3px;
+    }
+    
+    .main-wrapper {
+        padding: 18px;
+    }
+    
+   .grid-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    height: auto; /* Fixed height nahi, grow karega */
+    overflow-y: auto; /* Scroll allow */
+    padding: 15px;
+    align-content: center;
+    /* max-height: 85vh; hata diya – clipping rokne ke liye */
+}
+    
+    .box {
+        aspect-ratio: 1 / 1;
+        box-shadow: 0 9px 18px rgba(0,0,0,0.45);
+    }
+    
+    .box:hover {
+        transform: translateY(-4px) scale(1.015);
+        box-shadow: 0 13px 26px rgba(255, 106, 0, 0.13);
+    }
+    
+    .info-popup span {
+        font-size: 1.1rem;
+        letter-spacing: 2.5px;
+    }
+    
+    
+    /* Modal Adjustments for Tablet */
+    .modal-content {
+        flex-direction: row;
+        max-width: 90vw;
+        max-height: 85vh;
+        width: auto;
+    }
+    
+    .modal-image-container {
+        flex: 0 0 350px;
+        height: auto;
+    }
+    
+    .modal-details {
+        width: 350px;
+        padding: 30px;
+    }
+    
+    .modal-details h2 {
+        font-size: 2rem;
+    }
+    
+    .modal-details .candle-name {
+        font-size: 2rem;
+    }
+    
+    .modal-details .location {
+        font-size: 1.1rem;
+    }
+    
+    .modal-details p {
+        font-size: 1.1rem;
+    }
+    
+    .modal-candle-wrapper {
+        height: 140px;
+    }
+    
+    .big-candle {
+        transform: scale(1.1) translateX(-50%);
+    }
+    
+    .close-icon {
+        top: 12px;
+        right: 12px;
+        font-size: 1.8rem;
+    }
+}
+
+/* Desktop, Laptop, Computer: 6 columns per row */
+@media (min-width: 1200px) and (max-width: 1919px) {
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        letter-spacing: 4px;
+    }
+    
+    .main-wrapper {
+        padding: 20px;
+    }
+    
+    .grid-container {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 25px;
+        height: auto;
+        max-height: 90vh;
+        overflow: hidden;
+        padding: 20px;
+        align-content: center;
+    }
+    
+    .box {
+        aspect-ratio: 1 / 1;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    }
+    
+    .box:hover {
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: 0 15px 30px rgba(255, 106, 0, 0.15);
+    }
+    
+    .info-popup span {
+        font-size: 1.2rem;
+        letter-spacing: 3px;
+    }
+    
+    body {
+        overflow: hidden;
+    }
+    
+    /* Modal Adjustments for Desktop */
+    .modal-content {
+        flex-direction: row;
+        max-width: 85vw;
+        max-height: 80vh;
+        width: auto;
+    }
+    
+    .modal-image-container {
+        flex: 0 0 450px;
+        height: auto;
+    }
+    
+    .modal-details {
+        width: 400px;
+        padding: 40px;
+    }
+    
+    .modal-details h2 {
+        font-size: 2.2rem;
+    }
+    
+    .modal-details .candle-name {
+        font-size: 2.2rem;
+    }
+    
+    .modal-details .location {
+        font-size: 1.2rem;
+    }
+    
+    .modal-details p {
+        font-size: 1.2rem;
+    }
+    
+    .modal-candle-wrapper {
+        height: 160px;
+    }
+    
+    /* Inside @media (min-width: 1200px) and (max-width: 1919px) */
+.big-candle {
+    /* ✅ Correct Order: Translate first, then Scale */
+    transform: translateX(-50%) scale(1.3);
+}
+    
+    .close-icon {
+        top: 15px;
+        right: 15px;
+        font-size: 2rem;
+    }
+}
+
+/* Big Computer & TV: Keep 6 columns, but scale up slightly for larger screens */
+@media (min-width: 1920px) {
+    .main-wrapper {
+        max-width: 1920px;
+        padding: 30px;
+    }
+    
+    h2 {
+        font-size: 2.5rem;
+        margin-bottom: 25px;
+        letter-spacing: 5px;
+    }
+    
+    .grid-container {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 30px;
+        padding: 25px;
+        max-height: 92vh;
+    }
+    
+    .box {
+        aspect-ratio: 1 / 1;
+        box-shadow: 0 12px 24px rgba(0,0,0,0.55);
+    }
+    
+    .box:hover {
+        transform: translateY(-6px) scale(1.025);
+        box-shadow: 0 18px 36px rgba(255, 106, 0, 0.18);
+    }
+    
+    .info-popup span {
+        font-size: 1.3rem;
+        letter-spacing: 3.5px;
+    }
+    
+    /* Modal Adjustments for TV */
+    .modal-content {
+        max-width: 80vw;
+        max-height: 85vh;
+    }
+    
+    .modal-image-container {
+        flex: 0 0 550px;
+    }
+    
+    .modal-details {
+        width: 450px;
+        padding: 45px;
+    }
+    
+    .modal-details h2 {
+        font-size: 2.5rem;
+    }
+    
+    .modal-details .candle-name {
+        font-size: 2.5rem;
+    }
+    
+    .modal-details .location {
+        font-size: 1.3rem;
+    }
+    
+    .modal-details p {
+        font-size: 1.3rem;
+    }
+    
+    .modal-candle-wrapper {
+        height: 180px;
+    }
+    
+    .big-candle {
+    /* ✅ Correct Order */
+    transform: translateX(-50%) scale(1.6);
+}
+    
+    .close-icon {
+        top: 18px;
+        right: 18px;
+        font-size: 2.2rem;
+    }
+}
